@@ -1,0 +1,59 @@
+.navbar {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 15px 40px !important;
+    color: #fff !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 1000 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur !important;
+    height: 70px !important;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 1px;
+
+}
+.terminal-icon{
+    margin-right: 10px;
+    color: whitesmoke;
+    background-color: green !important;
+    height: 40px;
+    width: 60px;
+    border-radius: 10px;
+}
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav-item{
+    cursor: pointer;
+
+}
+.nav-link{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-link:hover{
+    color: green;
+}
+body{
+    margin: 0;
+    padding-top: 70px; /* Adjust this value based on the navbar height */
+}
